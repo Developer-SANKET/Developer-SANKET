@@ -1,27 +1,30 @@
 <h1 align="center">Hi 👋, I'm Sanket</h1>
 
 <p align="center">
-DevOps Engineer |  Platform Engineer | Site Reliability Engineering
+DevOps Engineer | Platform Engineer | Site Reliability Engineer
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=DevOps+Engineer;Platform+Engineer;Site+Reliability+Engineer;Cloud+Automation+Engineer" />
+<img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=DevOps+Engineer;Platform+Engineer;Site+Reliability+Engineer;Cloud+Automation+Engineer;Cloud+%26+AI+Enthusiast" />
 </p>
+
 
 ---
 
-## 🚀 DevOps Toolkit
+## 👨‍💻 Profile Summary
+
+DevOps Engineer experienced in building and managing cloud infrastructure, automating deployments, and solving critical infrastructure issues in production environments.
+
+Skilled in **CI/CD pipelines, containerization, Infrastructure as Code, and cloud platforms**. Passionate about improving system reliability, scalability, and developer productivity through automation.
+
+Currently exploring **AI-driven automation, cloud-native technologies, and next-generation DevOps practices.**
+
+---
+
+## 🚀 DevOps & Cloud Toolkit
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,linux,git,github,prometheus,grafana,python,bash" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Developer-SANKET&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
@@ -34,30 +37,23 @@ DevOps Engineer |  Platform Engineer | Site Reliability Engineering
 
 ---
 
-## 💻 Most Used Languages
+## 🌐 Connect With Me
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOURUSERNAME&theme=tokyo-night" />
+* LinkedIn: https://www.linkedin.com/in/sanket-patil-a57153173
+* X (Twitter): https://x.com/devsanketpatil
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Exploring
 
-- Kubernetes
-- AWS Networking
-- Jenkins Pipelines
-- Observability (Prometheus & Grafana)
-- Infrastructure as Code
+* Kubernetes & Cloud Native Systems
+* AI-assisted DevOps workflows
+* Observability (Prometheus & Grafana)
+* Advanced Cloud Networking
+* Infrastructure as Code
 
 ---
 
-## 👀 Profile Views
+## 📌 DevOps Philosophy
 
-![](https://komarev.com/ghpvc/?username=YOURUSERNAME&color=blue)
+> Automate everything. Monitor everything. Build systems that scale reliably.
