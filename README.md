@@ -21,7 +21,7 @@ DevOps Engineer |  Platform Engineer | Site Reliability Engineering
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=Developer-SANKET&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
@@ -29,7 +29,7 @@ DevOps Engineer |  Platform Engineer | Site Reliability Engineering
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOURUSERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Developer-SANKET&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
